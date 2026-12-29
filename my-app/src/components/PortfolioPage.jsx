@@ -43,9 +43,11 @@ export default function PortfolioPage(){
 				ProjectName={"webserv"}
 				ProjectPic={webserv_pic}
 				ProjectStack={"C++, HTTP, HTML/CSS"}
+				ProjectURL={"https://github.com/manon-cg/webserv"}
 				ProjectDescription={"Team project to build a functioning HTTP 1.1 server in C++. This involved research into protocols and sockets, parsing of configuration files and HTTP requests, and building the correct responses following request execution."}
 				ProjNumber="3"
 				PicNarrow={false}
+				Transform={"preview-transform"}
 				/>
 				<ProjectPreview
 				ProjectName={"philosophers"}
